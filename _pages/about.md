@@ -20,7 +20,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 
-Ming is a second-year Ph.D. student at The Chinese University of Hong Kong (CUHK). His research interests primarily focus on **compilers**, spanning both classical and quantum compilers. Specifically, his research broadly covers compiler construction and optimization, with a particular interest in applying AI techniques to the construction and optimization of compiler components, as well as designing effective compilers for different quantum computing platforms, including superconducting and neutral-atom systems.
+Ming is a second-year Ph.D. student at The Chinese University of Hong Kong (CUHK). His research focuses on **compilers**, spanning both classical and quantum computing, with an emphasis on compiler construction and optimization. He is particularly interested in leveraging AI techniques to design and optimize compiler components, as well as developing effective compilers for diverse quantum computing platforms, including superconducting and neutral-atom systems.
 
 # 📖 Educations
 - *2025.08 - Now*, **The Chinese University of Hong Kong**, Hong Kong, SAR.
@@ -50,9 +50,14 @@ Ming is a second-year Ph.D. student at The Chinese University of Hong Kong (CUHK
   </h3>
   <ul>
     <li>
-         <b>[ICSE &#39;27]</b> <a href="https://arxiv.org/abs/2607.04586"><b>QTuner: A Feature-Guided Adaptive Framework for Quantum-Compiler Optimization Pass Tuning.</b></a><br>
+        <b>[ICSE &#39;27]</b> <a href="https://arxiv.org/abs/2607.04586"><b>QTuner: A Feature-Guided Adaptive Framework for Quantum-Compiler Optimization Pass Tuning.</b></a><br>
         <span><b>M. Zhong</b>, X. Ren, J. Cheng, S. Li, Z. Liang</span><br>
         <span style="color:#44b389">49th IEEE/ACM International Conference on Software Engineering, 2027. (CORE A*)</span>
+    </li>
+    <li>
+        <b>[TOSEM &#39;26]</b> <a href="xxxxx"><b>Understanding and Boosting Large Language Models for Quantum SDK Version Migration.</b></a><br>
+        <span><b>M. Zhong</b>, Z. Zhang, Z. Wang, X. Ren, J. Cheng, T. Ho, S. Li, Z. Liang</span><br>
+        <span style="color:#44b389">ACM Transactions on Software Engineering and Methodology, 2026. (CORE A*)</span>
     </li>
     <li>
         <b>[ICCAD &#39;26]</b> <a href="http://arxiv.org/abs/2511.10921"><b>MERA:  Mid-Circuit-Measurement Error-Aware Compilation Framework for Quantum Circuits.</b></a><br>
@@ -106,6 +111,11 @@ Ming is a second-year Ph.D. student at The Chinese University of Hong Kong (CUHK
         <b>[HPCA &#39;27]</b> <a href="https://arxiv.org/abs/2606.31833"><b>BRIDGE: Lazy-Move Compilation for Dual-Species Neutral-Atom Quantum Computers.</b></a><br>
         <span>C. Huang, J. Wang, Z. Zhang, <b>M. Zhong</b>, Z. Fu, Z. Liang, Y. Sun, D. Liu</span><br>
         <span style="color:#44b389">33rd IEEE International Symposium on High-Performance Computer Architecture, 2027. (CORE A*)</span>
+      </li>
+      <li>
+        <b>[TOSEM &#39;26]</b> <a href="xxxxx"><b>Understanding and Boosting Large Language Models for Quantum SDK Version Migration.</b></a><br>
+        <span><b>M. Zhong</b>, Z. Zhang, Z. Wang, X. Ren, J. Cheng, T. Ho, S. Li, Z. Liang</span><br>
+        <span style="color:#44b389">ACM Transactions on Software Engineering and Methodology, 2026. (CORE A*)</span>
       </li>
       <li>
         <b>[ICCAD &#39;26]</b> <a href="http://arxiv.org/abs/2511.10921"><b>MERA:  Mid-Circuit-Measurement Error-Aware Compilation Framework for Quantum Circuits.</b></a><br>
