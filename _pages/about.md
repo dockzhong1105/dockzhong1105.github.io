@@ -92,79 +92,108 @@ Ming is a second-year Ph.D. student at The Chinese University of Hong Kong (CUHK
     </ul>
   </div>
 
-  <div id="full-pubs" style="display:none;">
-    <ul>
-      <li>
-        <b>[Pre-print]</b> <a href="https://arxiv.org/abs/2610.29170"><b>Turning Quantum Compiler Configuration Selection Upside Down: A Top-Down Paradigm.</b></a><br>
-        <span><b>M. Zhong</b>, X. Ren, K. Zheng, Z. Zeng, S. Zheng, S. Li, Z. Liang</span><br>
-      </li>
-      <li>
-        <b>[Pre-print]</b> <a href="https://arxiv.org/abs/2602.18511"><b>Beyond Pass-by-Pass Optimization: Intent-Driven IR Optimization with Large Language Models.</b></a><br>
-        <span>L. Qiu, Z. Yang, F. Lv, <b>M. Zhong</b>, H. Cui, X. Feng</span><br>
-      </li>
-      <li>
-         <b>[ICSE &#39;27]</b> <a href="https://arxiv.org/abs/2607.04586"><b>QTuner: A Feature-Guided Adaptive Framework for Quantum-Compiler Optimization Pass Tuning.</b></a><br>
-        <span><b>M. Zhong</b>, X. Ren, J. Cheng, S. Li, Z. Liang</span><br>
-        <span style="color:#44b389">49th IEEE/ACM International Conference on Software Engineering, 2027. (CORE A*)</span>
-    </li>
+<div id="full-pubs" style="display:none;">
+
+  <h3 style="color:#2F6FD6">
+    First-Author Publications
+  </h3>
+
+  <ul>
     <li>
-        <b>[HPCA &#39;27]</b> <a href="https://arxiv.org/abs/2606.31833"><b>BRIDGE: Lazy-Move Compilation for Dual-Species Neutral-Atom Quantum Computers.</b></a><br>
-        <span>C. Huang, J. Wang, Z. Zhang, <b>M. Zhong</b>, Z. Fu, Z. Liang, Y. Sun, D. Liu</span><br>
-        <span style="color:#44b389">33rd IEEE International Symposium on High-Performance Computer Architecture, 2027. (CORE A*)</span>
-      </li>
-      <li>
-        <b>[TOSEM &#39;26]</b> <a href="xxxxx"><b>Understanding and Boosting Large Language Models for Quantum SDK Version Migration.</b></a><br>
-        <span><b>M. Zhong</b>, Z. Zhang, Z. Wang, X. Ren, J. Cheng, T. Ho, S. Li, Z. Liang</span><br>
-        <span style="color:#44b389">ACM Transactions on Software Engineering and Methodology, 2026. (CORE A*)</span>
-      </li>
-      <li>
-        <b>[ICCAD &#39;26]</b> <a href="http://arxiv.org/abs/2511.10921"><b>MERA:  Mid-Circuit-Measurement Error-Aware Compilation Framework for Quantum Circuits.</b></a><br>
-        <span><b>M. Zhong</b>, Z. Zhang, X. Ren, C. Zhu, S. Niu, Z. Liang</span><br>
-        <span style="color:#44b389">IEEE/ACM 45th International Conference on Computer-Aided Design, 2026. (CORE A)</span>
-      </li>
-      <li>
-        <b>[ICCD &#39;26]</b> <a href="xxxxx"><b>LLM-Empowered Cross-SDK Tuning of Quantum Compiler Optimization Passes.</b></a><br>
-        <span><b>M. Zhong</b>, Z. Liang</span><br>
-        <span style="color:#8B6BA8"><b>Invited Paper</b></span><br>
-        <span style="color:#44b389">IEEE 44th International Conference on Computer Design, 2026. (CORE C)</span>
-      </li>
-      <li>
-        <b>[SANER &#39;26]</b> <a href="https://ieeexplore.ieee.org/abstract/document/11576746"><b>A Multi-Modal Retrieval-Augmented Framework for Compiler Backend Generation with LLMs.</b></a><br>
-        <span><b>M. Zhong</b>, F. Lv, H. Geng, X. Sun, L. Wang, L. Qiu,  H. Cui, X. Feng</span><br>
-        <span style="color:#44b389">IEEE 33rd International Conference on Software Analysis, Evolution and Reengineering, 2026. (CORE A)</span>
-      </li>
-      <li>
-        <b>[TOSEM &#39;25]</b> <a href="https://dl.acm.org/doi/10.1145/3764585"><b>BePilot: An AI Programming Assistant for Compiler Backend Development.</b></a><br>
-        <span><b>M. Zhong</b>, X. Sun, F. Lv, L. Wang, H. Geng, L. Qiu, H. Cui, X. Feng</span><br>
-        <span style="color:#44b389">ACM Transactions on Software Engineering and Methodology, 2025. (CORE A*)</span>
-      </li>
-      <li>
-        <b>[CGO &#39;25]</b> <a href="https://dl.acm.org/doi/10.1145/3696443.3708931"><b>VEGA: Automatically Generating Compiler Backends Using a Pre-Trained Transformer Model.</b></a><br>
-        <span><b>M. Zhong</b>, F. Lv, L. Wang, L. Qiu, Y. Wang, Y. Liu, H. Cui, X. Feng, J. Xue</span><br>
-        <span style="color:#44b389">ACM/IEEE 23rd International Symposium on Code Generation and Optimization, 2025. (CORE A)</span>
-      </li>
-      <li>
-        <b>[SANER &#39;25]</b> <a href="https://ieeexplore.ieee.org/abstract/document/10992492"><b>Boosting Large Language Models for System Software Retargeting: A Preliminary Study.</b></a><br>
-        <span><b>M. Zhong</b>, F. Lv, L. Wang, L. Qiu, H. Geng, H. Cui, X. Feng</span><br>
-        <span style="color:#44b389">IEEE 32nd International Conference on Software Analysis, Evolution and Reengineering, 2025. (CORE A)</span>
-      </li>
-      <li>
-        <b>[NeurIPS &#39;25]</b> <a href="https://neurips.cc/virtual/2025/poster/121626"><b>IR-OptSet: An Optimization-Sensitive Dataset for Advancing LLM-Based IR Optimizer.</b></a><br>
-        <span>Z. Yang, L. Qiu, F. Lv, <b>M. Zhong</b>,  Z. Chai, H. Zhou, H. Cui, X. Feng</span><br>
-        <span style="color:#44b389">39th Annual Conference on Neural Information Processing Systems, 2025. (CORE A*)</span>
-      </li>
-      <li>
-        <b>[NeurIPS &#39;24]</b> <a href="https://neurips.cc/virtual/2024/poster/97455"><b>ComBack: A Versatile Dataset for Enhancing Compiler Backend Development Efficiency.</b></a><br>
-        <span><b>M. Zhong</b>, F. Lv, L. Wang, H. Geng, L. Qiu, H. Cui, X. Feng</span><br>
-        <span style="color:#44b389">38th Annual Conference on Neural Information Processing Systems, 2024. (CORE A*)</span>
-      </li>
-      <li>
-        <b>[ISSRE &#39;23]</b> <a href="https://ieeexplore.ieee.org/document/10301269"><b>OPTango: Multi-central Representation Learning against Innumerable Compiler Optimization for Binary Diffing.</b></a><br>
-        <span>H. Geng, <b>M. Zhong</b>, P. Zhang, F. Lv, X. Feng</span><br>
-        <span style="color:#44b389">IEEE 34rd International Symposium on Software Reliability Engineering, 2023. (CORE A)</span>
-      </li>
-    </ul>
-  </div>
+      <b>[Pre-print]</b> <a href="https://arxiv.org/abs/2610.29170"><b>Turning Quantum Compiler Configuration Selection Upside Down: A Top-Down Paradigm.</b></a><br>
+      <span><b>M. Zhong</b>, X. Ren, K. Zheng, Z. Zeng, S. Zheng, S. Li, Z. Liang</span><br>
+    </li>
+
+    <li>
+      <b>[ICSE &#39;27]</b> <a href="https://arxiv.org/abs/2607.04586"><b>QTuner: A Feature-Guided Adaptive Framework for Quantum-Compiler Optimization Pass Tuning.</b></a><br>
+      <span><b>M. Zhong</b>, X. Ren, J. Cheng, S. Li, Z. Liang</span><br>
+      <span style="color:#44b389">49th IEEE/ACM International Conference on Software Engineering, 2027. (CORE A*)</span>
+    </li>
+
+    <li>
+      <b>[TOSEM &#39;26]</b> <a href="xxxxx"><b>Understanding and Boosting Large Language Models for Quantum SDK Version Migration.</b></a><br>
+      <span><b>M. Zhong</b>, Z. Zhang, Z. Wang, X. Ren, J. Cheng, T. Ho, S. Li, Z. Liang</span><br>
+      <span style="color:#44b389">ACM Transactions on Software Engineering and Methodology, 2026. (CORE A*)</span>
+    </li>
+
+    <li>
+      <b>[ICCAD &#39;26]</b> <a href="http://arxiv.org/abs/2511.10921"><b>MERA: Mid-Circuit-Measurement Error-Aware Compilation Framework for Quantum Circuits.</b></a><br>
+      <span><b>M. Zhong</b>, Z. Zhang, X. Ren, C. Zhu, S. Niu, Z. Liang</span><br>
+      <span style="color:#44b389">IEEE/ACM 45th International Conference on Computer-Aided Design, 2026. (CORE A)</span>
+    </li>
+
+    <li>
+      <b>[ICCD &#39;26]</b> <a href="xxxxx"><b>LLM-Empowered Cross-SDK Tuning of Quantum Compiler Optimization Passes.</b></a><br>
+      <span><b>M. Zhong</b>, Z. Liang</span><br>
+      <span style="color:#8B6BA8"><b>Invited Paper</b></span><br>
+      <span style="color:#44b389">IEEE 44th International Conference on Computer Design, 2026. (CORE C)</span>
+    </li>
+
+    <li>
+      <b>[SANER &#39;26]</b> <a href="https://ieeexplore.ieee.org/abstract/document/11576746"><b>A Multi-Modal Retrieval-Augmented Framework for Compiler Backend Generation with LLMs.</b></a><br>
+      <span><b>M. Zhong</b>, F. Lv, H. Geng, X. Sun, L. Wang, L. Qiu, H. Cui, X. Feng</span><br>
+      <span style="color:#44b389">IEEE 33rd International Conference on Software Analysis, Evolution and Reengineering, 2026. (CORE A)</span>
+    </li>
+
+    <li>
+      <b>[TOSEM &#39;25]</b> <a href="https://dl.acm.org/doi/10.1145/3764585"><b>BePilot: An AI Programming Assistant for Compiler Backend Development.</b></a><br>
+      <span><b>M. Zhong</b>, X. Sun, F. Lv, L. Wang, H. Geng, L. Qiu, H. Cui, X. Feng</span><br>
+      <span style="color:#44b389">ACM Transactions on Software Engineering and Methodology, 2025. (CORE A*)</span>
+    </li>
+
+    <li>
+      <b>[CGO &#39;25]</b> <a href="https://dl.acm.org/doi/10.1145/3696443.3708931"><b>VEGA: Automatically Generating Compiler Backends Using a Pre-Trained Transformer Model.</b></a><br>
+      <span><b>M. Zhong</b>, F. Lv, L. Wang, L. Qiu, Y. Wang, Y. Liu, H. Cui, X. Feng, J. Xue</span><br>
+      <span style="color:#44b389">ACM/IEEE 23rd International Symposium on Code Generation and Optimization, 2025. (CORE A)</span>
+    </li>
+
+    <li>
+      <b>[SANER &#39;25]</b> <a href="https://ieeexplore.ieee.org/abstract/document/10992492"><b>Boosting Large Language Models for System Software Retargeting: A Preliminary Study.</b></a><br>
+      <span><b>M. Zhong</b>, F. Lv, L. Wang, L. Qiu, H. Geng, H. Cui, X. Feng</span><br>
+      <span style="color:#44b389">IEEE 32nd International Conference on Software Analysis, Evolution and Reengineering, 2025. (CORE A)</span>
+    </li>
+
+    <li>
+      <b>[NeurIPS &#39;24]</b> <a href="https://neurips.cc/virtual/2024/poster/97455"><b>ComBack: A Versatile Dataset for Enhancing Compiler Backend Development Efficiency.</b></a><br>
+      <span><b>M. Zhong</b>, F. Lv, L. Wang, H. Geng, L. Qiu, H. Cui, X. Feng</span><br>
+      <span style="color:#44b389">38th Annual Conference on Neural Information Processing Systems, 2024. (CORE A*)</span>
+    </li>
+  </ul>
+
+
+  <h3 style="color:#2F6FD6">
+    Co-Authored Publications
+  </h3>
+
+  <ul>
+    <li>
+      <b>[Pre-print]</b> <a href="https://arxiv.org/abs/2602.18511"><b>Beyond Pass-by-Pass Optimization: Intent-Driven IR Optimization with Large Language Models.</b></a><br>
+      <span>L. Qiu, Z. Yang, F. Lv, <b>M. Zhong</b>, H. Cui, X. Feng</span><br>
+    </li>
+
+    <li>
+      <b>[HPCA &#39;27]</b> <a href="https://arxiv.org/abs/2606.31833"><b>BRIDGE: Lazy-Move Compilation for Dual-Species Neutral-Atom Quantum Computers.</b></a><br>
+      <span>C. Huang, J. Wang, Z. Zhang, <b>M. Zhong</b>, Z. Fu, Z. Liang, Y. Sun, D. Liu</span><br>
+      <span style="color:#44b389">33rd IEEE International Symposium on High-Performance Computer Architecture, 2027. (CORE A*)</span>
+    </li>
+
+    <li>
+      <b>[NeurIPS &#39;25]</b> <a href="https://neurips.cc/virtual/2025/poster/121626"><b>IR-OptSet: An Optimization-Sensitive Dataset for Advancing LLM-Based IR Optimizer.</b></a><br>
+      <span>Z. Yang, L. Qiu, F. Lv, <b>M. Zhong</b>, Z. Chai, H. Zhou, H. Cui, X. Feng</span><br>
+      <span style="color:#44b389">39th Annual Conference on Neural Information Processing Systems, 2025. (CORE A*)</span>
+    </li>
+
+    <li>
+      <b>[ISSRE &#39;23]</b> <a href="https://ieeexplore.ieee.org/document/10301269"><b>OPTango: Multi-central Representation Learning against Innumerable Compiler Optimization for Binary Diffing.</b></a><br>
+      <span>H. Geng, <b>M. Zhong</b>, P. Zhang, F. Lv, X. Feng</span><br>
+      <span style="color:#44b389">IEEE 34th International Symposium on Software Reliability Engineering, 2023. (CORE A)</span>
+    </li>
+  </ul>
+
+</div>
+
+
+
 
 
 
